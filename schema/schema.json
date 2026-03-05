@@ -1408,6 +1408,34 @@
       ]
     },
     {
+      "name": "bdev_dflash_create",
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "description": "Bdev name to use"
+        },
+        {
+          "name": "num_blocks",
+          "type": "number",
+          "required": true,
+          "description": "Number of blocks"
+        }
+      ]
+    },
+    {
+      "name": "bdev_dflash_delete",
+      "params": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "description": "Bdev name"
+        }
+      ]
+    },
+    {
       "name": "bdev_aio_create",
       "params": [
         {

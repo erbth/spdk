@@ -47,3 +47,6 @@ scripts/pkgdep/requirements.txt
 .run_test_name
 .spdk-isal.log
 .spdk-isal-crypto.log
+
+/mysession.vim
+/test.json
